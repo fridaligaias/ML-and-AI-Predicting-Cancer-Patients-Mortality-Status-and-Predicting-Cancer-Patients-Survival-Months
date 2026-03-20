@@ -1,1 +1,1 @@
-# ML-and-AI-Predicting-Cancer-Patients-Mortality-Status-and-Predicting-Cancer-Patients-Survival-Months
+# Medical Survival Prediction System | ML Classification & Regression
